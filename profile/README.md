@@ -1,79 +1,61 @@
-# ☁️ Our AWS Organisation
+# ☁️ AWS Cloud Club – University of Melbourne
 
-> Clean. Scalable. Cloud-first.
-
----
-
-## 👋 About
-
-We are a team exploring and building on **Amazon Web Services (AWS)**, focusing on learning, collaboration, and best practices in modern cloud engineering.
+> Learn. Build. Connect.
 
 ---
 
-## 📊 Activity & Contributions
+## 👋 About Us
 
-Even though we are early in our journey, our organisation is actively growing:
+The **AWS Cloud Club at the University of Melbourne** is a student-led community for anyone interested in cloud computing, artificial intelligence, and modern software systems.
 
-* 🚀 Regular commits across repositories
-* 🌿 Feature-based development workflow
-* 🤝 Collaborative pull requests & reviews
-* 📈 Continuous learning and experimentation
+We aim to empower students with hands-on experience in AWS through:
 
-> This space reflects our **progress, consistency, and teamwork**.
+* Workshops
+* Hackathons
+* Certification study groups
+* Industry events
 
----
-
-## 📂 Repositories
-
-Our repositories currently focus on:
-
-* ⚙️ Practice & experimentation
-* ☁️ AWS service exploration
-* 🔧 Setup & configuration projects
-
-As we grow, this section will evolve with:
-
-* Production-ready systems
-* Scalable cloud architectures
-* Real-world applications
+Whether you’re a beginner or an advanced user, we provide a supportive environment to grow your skills and network.
 
 ---
 
-## 🧰 Tech Focus
+## 🎯 Our Mission
 
-* **Cloud:** AWS (EC2, S3, Lambda, IAM)
-* **DevOps:** GitHub Actions (learning phase)
-* **IaC:** Terraform / CloudFormation (exploration)
-
----
-
-## 🎯 Our Goal
-
-To build strong foundations in:
-
-* Cloud architecture
-* Scalable system design
-* DevOps practices
+* 🚀 Foster innovation through real-world cloud projects and hackathons
+* 📚 Deliver beginner-friendly and accessible learning experiences
+* 🤝 Connect students with industry professionals and AWS experts
+* 🎓 Support AWS certifications and career pathways
 
 ---
 
-## ✨ What Makes This Org Special
+## 👥 Team
 
-* 📈 Focus on consistent contributions over time
-* 🧠 Learning-driven development
-* 🤝 Team collaboration
-* 🔄 Continuous improvement mindset
+**Executive Committee**
+
+* President – Agam Johal
+* Secretary – Kaavya Bhatia
+* Treasurer – Bhavin Garg
+
+**Team Members**
+
+* Raghav Dabra 
+* Manu Malempati
+* Hasith Uwage Don
 
 ---
 
-## 🚀 Coming Soon
+## 🔗 Our Work
 
-* Real-world AWS projects
-* Deployment pipelines
-* Architecture diagrams
+* 🌿 Practice repositories and cloud experiments
+* ⚙️ AWS hands-on projects
+* 🔧 Learning-focused implementations
 
 ---
 
-## ⭐
+## 📬 Contact
 
-> "Start small. Scale big. Stay consistent."
+📧 [awscloudclubunimelb@gmail.com](mailto:awscloudclubunimelb@gmail.com)
+📍 University of Melbourne, VIC 3010
+
+---
+ > "Start small. Build in the cloud. Grow together."
